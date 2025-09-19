@@ -1,0 +1,620 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor:url(solar.webp),auto;
+}
+#first{
+    background:url(https://cdn.pixabay.com/photo/2017/08/15/08/23/stars-2643089_960_720.jpg) ;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+#pages{
+    
+    
+    display :flex;
+      justify-content: space-evenly;
+      align-items: center;
+      column-gap: 30px;
+}
+
+
+.solar{
+    padding: 40px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.neptune {
+    width: 900px;
+    height: 900px;
+    border:1px solid white;
+    border-radius: 50%;
+    padding: 3.2rem;
+    animation: rotate 10s linear infinite ;
+}
+.neptune1{
+    width:75px;
+    height: 75px;
+    position: absolute;
+    left:22%;
+    top:2%;
+}
+
+.uranus {
+    width: 800px;
+    height: 800px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    
+
+}
+.uranus1{
+    width:65px;
+    height: 65px;
+    position: absolute;
+    right:25%;
+    top:0%;
+}
+
+.satrun {
+    width: 700px;
+    height: 700px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.satrun1{
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    left:15%;
+    top:5%;
+}
+
+.jupiter {
+    width: 600px;
+    height: 600px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.jupiter1{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    right:75%;
+    bottom:6.5%;
+}
+
+.mars {
+    width: 500px;
+    height: 500px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.mars1{
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    left:75%;
+    bottom:6.6%;
+}
+
+
+.earth {
+    width: 400px;
+    height: 400px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.earth1{
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    left:10%;
+    bottom:4.5%;
+}
+
+.venus {
+    width: 300px;
+    height: 300px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.venus1{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    left:75%;
+    top:3%;
+}
+
+.mercury {
+    width: 200px;
+    height: 200px;
+    border:1px solid white;
+    border-radius: 50%;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+}
+.mercury1{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    left:-5%;
+    top:0%;
+}
+#sun{
+    height:70%;
+    width: 70%;
+    background: url(sun.png);
+    
+    background-position: center;
+    background-size: cover;
+    animation: rotate 5s ease-in-out infinite;
+}
+@keyframes rotate{
+    100%{
+        transform : rotate(360deg)
+    }
+}
+#h{
+    background: linear-gradient(red,rgb(0, 255, 34));
+    background-clip: text;
+    color:transparent;
+    font-size: 3.2rem;
+    align-items: center;
+    justify-content: center;
+}
+#p{
+    font-size: 1.8rem;
+    
+}
+#second{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+}
+#third{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+
+
+}
+.card{
+    height: 300px;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+    perspective: 1000px;   /*It defines the depth*/
+}
+
+#parent{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 1s;
+    transform-style: preserve-3d;
+}
+
+#front{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background: url('solar.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+#back{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+    
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}
+#front1{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background: url('https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000393/GSFC_20171208_Archive_e000393~orig.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+#back1{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+   align-items: center;
+   justify-content: center;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}
+#front2{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background: url('https://cdn.mos.cms.futurecdn.net/VqMjKfCFSqbP97xWKsxeXG-650-80.png.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+#back2{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+    
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}
+#front3{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background: url('https://images.ctfassets.net/cnu0m8re1exe/24ZXqqKC4mfiF2q87OhG6S/2cb32c22577b68ba2f45737ab6637c12/asteroid-in-space.jpg?fm=jpg&fl=progressive&w=350&h=233&fit=fill');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+#back3{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+    
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}#front4{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background: url('https://assets.science.nasa.gov/dynamicimage/assets/science/astro/universe/internal_resources/332/Milky_Way_illustration-1.jpeg?w=800&h=800&fit=clip&crop=faces%2Cfocalpoint');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+#back4{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+    
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}#front5{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background: url('https://thumbs.dreamstime.com/b/girl-watching-stars-night-sky-girl-watching-stars-night-sky-103122385.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+}
+
+#back5{
+    border-radius: 20px;
+    position: absolute;
+    width: 100%;
+    height: 70%;
+    background-color: lightblue;
+   
+    align-items: center;
+    justify-content: center;
+    backface-visibility: hidden;
+    transform: rotateY(180deg);
+}
+.card:hover #parent{
+    transform: rotateY(180deg);
+}
+#h1{
+    background: linear-gradient(red,rgb(55, 0, 255));
+    background-clip: text;
+    color:transparent;
+    font-size: 3.2rem;
+    align-items: center;
+    justify-content: center;
+}
+#h2{
+    
+    justify-content: center;
+    align-items: center;
+}
+#planets{
+    background:url('https://cdn.pixabay.com/photo/2022/02/23/17/08/planets-7031048_1280.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment:fixed;
+    
+    
+}
+#M1{
+    display:flex;
+    align-items: center;
+    text-align: justify;
+  
+}
+#gallery{
+    background-image: url('https://media.istockphoto.com/id/139258003/photo/planets.jpg?s=612x612&w=0&k=20&c=PFGUhH9Vt7EvuwBt9JcdBnenjScUSqlWLjoeC9LYx0I=');
+    width:300px;
+    height: 400px;
+    border-radius: 7%;
+    color: white;
+    opacity: 0.5;
+}
+#gallery:hover{
+    opacity: 1.5;
+}
+a{
+    color: rgb(203, 238, 238);
+    font-size: 1.5rem;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    justify-content: space-around;
+    padding-right: 20px;
+    
+}
+a:hover{
+            font-size: 2rem;
+            color: aqua;
+          
+            
+        }
+#gallery1{
+    background-image: url('https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2017/04/STScI-01EVSG4P65KZZHCK1KJ9K32FEJ.png?w=400&h=225&fit=crop&crop=faces%2Cfocalpoint');
+    width:300px;
+    height: 400px;
+    border-radius: 7%;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.5;
+}
+#gallery1:hover{
+    opacity: 1.5;
+}
+
+#gallery2{
+    background-image: url('https://images-assets.nasa.gov/image/PIA23165/PIA23165~large.jpg?w=400&h=225&fit=crop&crop=faces%2Cfocalpoint');
+    width:300px;
+    height: 400px;
+    border-radius: 7%;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.5;
+}
+#gallery2:hover{
+    opacity: 1.5;
+}
+#gallery3{
+    background-image: url('https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar/2023/06/PIA22190_1600.jpg?w=1600&h=800&fit=clip&crop=faces%2Cfocalpoint');
+    width:300px;
+    height: 400px;
+    border-radius: 7%;
+    color: white;
+    background-repeat: no-repeat;
+    background-size: cover;
+    opacity: 0.5;
+}
+#gallery3:hover{
+    opacity: 1.5;
+}
+#footer{
+            width:100%;
+            height: 400px;
+            background-image: url('https://t4.ftcdn.net/jpg/02/50/95/91/360_F_250959105_KFS05K9HHels3cK6nZcID63s1sEjciGn.jpg');
+             background-repeat: no-repeat;
+            background-size: cover;
+            align-items: center;
+            color: rgb(203, 238, 238);
+            font-size: 1rem;
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+
+        }
+  #h3{
+    background: linear-gradient(red,rgb(0, 255, 34));
+    background-clip: text;
+    color:transparent;
+    font-size: 3.2rem;
+    align-items: center;
+    justify-content: center;
+    animation-name: glow;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+  }      
+  @keyframes glow{
+    0%{
+        font-size: 2.5rem;
+        background: linear-gradient(red,rgb(0, 255, 34));
+    background-clip: text;
+    color:transparent;
+    
+    }
+    
+    
+    100%{
+        font-size: 4rem;
+        background: linear-gradient(yellow,maroon);
+    background-clip: text;
+    color:transparent;
+   
+    }
+  }
+  .background{
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt--3hclgfDR0O1zxVJO1Z0wXyFoyCcwiAFw&s);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    
+    animation: sky 15s ease-in-out infinite ;
+  }
+  @keyframes sky{
+    0%{
+        opacity: 1;
+    
+    }
+    25%{
+        opacity: 0.7;
+      
+    }
+    50%{
+       filter: grayscale(1);
+    
+    }
+    
+    
+    75%{
+       opacity: 0.7;
+    }
+    100%{
+        opacity: 1;
+    }
+
+  }
+  .lunar{
+
+  background-image: url(https://static.vecteezy.com/system/resources/previews/021/249/965/non_2x/background-starry-night-sky-stars-sky-night-silhouette-of-the-mountains-vector.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+    
+    
+    animation: sky 15s ease-in-out infinite ;
+  }
+  .orbit{
+    background-image: url(https://png.pngtree.com/thumb_back/fw800/background/20220312/pngtree-planet-earth-in-outer-space-image_1062008.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-attachment: fixed;
+  }
+  .rotation{
+    display: flex;
+    color: white;
+    font-size: 1.7rem;
+    
+  }
+  .rotation1{
+    display: flex;
+    color: white;
+    font-size: 1.7rem;
+    
+  }
+  .rotation2{
+   
+    color: white;
+    font-size: 1.7rem;
+    
+  }
+.menu{
+    display:none;
+}
+@media (max-width:680px){
+    #pages{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+}
+
+ 
+
+
+
+
+
+
+
+

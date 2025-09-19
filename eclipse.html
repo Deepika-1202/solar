@@ -1,0 +1,236 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+       
+        <title>Solar System</title>
+        
+    </head>
+    <style>
+            *{
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+            body {
+            background-color: #ffe4d6;
+            width: 100vw;
+            height: 100vh;
+            
+            
+            }
+            #universe{
+                width: 20vw;
+                aspect-ratio: 1;
+                background-color: #f3763800;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .sun{
+                width: 10vw;
+                aspect-ratio: 1;
+              overflow: hidden;
+                position: relative;
+            &::after{
+            content: "";
+            width: inherit;
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-radius: inherit;
+            aspect-ratio: 1;
+            background-color: rgba(0, 0, 0, 0.822);
+            border-radius: 50%;
+            animation: moonwalk 15s ease-in-out infinite;
+    }
+            }
+            @keyframes moonwalk{
+    0%{
+        translate: 100%;
+        scale: 1;
+    
+    }
+    
+    
+    50%{
+        translate: 0%;
+        scale: 0.9;
+    }
+    100%{
+        translate: -100%;
+        scale: 0.9;
+    }
+}
+.stars{
+     width: 30vw;
+     aspect-ratio: 1;
+     background-color: #f3763800;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+}
+.moon{
+    width: 10vw;
+                aspect-ratio: 1;
+              overflow: hidden;
+                position: relative;
+               
+            &::after{
+            content: "";
+            width: inherit;
+            position: absolute;
+            top: 0;
+            left: 0;
+            border-radius: inherit;
+            aspect-ratio: 1;
+            background-color: rgba(0, 0, 0, 0.822);
+            border-radius: 50%;
+            animation: moonwalk 15s ease-in-out infinite;
+    }
+}
+        </style>
+    
+    <body>
+        <div class="background">
+        <div class="second">
+            <header>
+                <div id="pages" >
+                     
+                    <a href="index.html">
+                        <img src="home.png"style="width:90px" >
+                        
+                    </a>
+                     <a href="planets.html">
+                        <img src="planets.png" style="width:80px">
+                        
+                     </a>
+                     
+                    <a href="eclipse.html">
+                        <img src="eclipse.png"style="width:90px" >
+                    </a>
+                    <a href="about us.html">
+                        <img src="space.png"style="width:80px">
+                    </a>
+                </div>
+                <div class="menu">
+                    <img src="menu.png" style="width:50px" alt="">
+                </div>
+                <marquee style="font-size: 1.3rem; color:darkblue;"> Mercury &nbsp;  &nbsp; &nbsp;&nbsp;&nbsp; Venus  &nbsp; &nbsp;&nbsp;&nbsp; &nbsp; Earth  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  Mars  &nbsp;&nbsp;&nbsp;&nbsp; &nbsp;  Jupiter &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Satrun&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;  Uranus &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Neptune</marquee>
+            </header><br><hr>
+            <center>
+               
+            <div id="universe">
+                <div class="sun">
+                    <img src="sun.png" style="width: 100%;height:100%; display: flex;">
+                   
+                </div>
+                
+            
+       </center>
+        <h1 style="padding:20px;font-size: 3rem;font-weight:bold;font-style:normal ; background: linear-gradient(maroon,blue);
+    background-clip: text;
+    color:transparent;">SOLAR ECLIPSE: </h1>
+        <h6 style="font-size: 1.3rem; color: black;">A solar eclipse occurs when the Moon passes between Earth and the Sun, obscuring the Sun's view from a part of the Earth, either totally or partially. This alignment typically happens about every six months during the new moon phase when the Moon's orbital plane is closest to Earth's orbital plane. In a total solar eclipse, the Sun is completely covered by the Moon, while in partial and annular eclipses, the Sun is only partially obscured.
+            They can only be seen from a relatively small area on Earth.
+
+Total solar eclipses recur at any given location approximately once every 360 to 410 years.
+
+The Moon's orbit is tilted about 5 degrees relative to Earth's orbit, which is why eclipses do not happen every new moon.
+
+At least two and up to five solar eclipses occur annually worldwide, but no more than two can be total.
+
+The longest duration recorded for a total solar eclipse is about 7 minutes and 29 seconds.
+
+Solar eclipses are best viewed safely with special eclipse glasses or indirect viewing techniques.
+        </h6><br>
+
+        <ol style="font-size: 1.3rem; color: black;">
+            <li>There are different types of solar eclipses:</li>
+            <li>Total Solar Eclipse: The Moon completely covers the Sun, creating darkness during the day and allowing observers to see the Sun’s corona.</li>
+            <li>Partial Solar Eclipse: Only part of the Sun is obscured by the Moon.</li>
+            <li>Annular Solar Eclipse: The Moon appears smaller than the Sun and leaves a bright ring, called the "Ring of Fire," visible around the Moon.</li>
+            <li>Hybrid Solar Eclipse: This rare type shifts between total and annular eclipse along its path.</li>
+        </ol><br>
+        <h6 style="font-size: 1.3rem; color: black;">The Moon's shadow has two main parts:
+
+Umbra: The darker, central shadow where the Sun is fully blocked, producing a total eclipse.
+
+Penumbra: A lighter, outer shadow causing a partial eclipse.
+
+The path of the Moon's shadow, called the eclipse path, moves quickly across Earth's surface due to the motions of Earth and Moon.
+
+Solar eclipses only happen at new moon, when the Sun, Moon, and Earth align closely.
+
+The Moon's elliptical orbit causes variations in apparent size, impacting the type and duration of eclipses.</h6>
+         </div></div><center>
+         <h1 style="padding:20px;font-size: 3rem;font-weight:bold;font-style:normal; background: linear-gradient(maroon,blue);
+    background-clip: text;
+    color:transparent;"> ECLIPSES </h1>
+            </center>
+    <div class="lunar">
+        <center>
+         <div class="stars">
+            <div class="moon">
+                <img src="moon.png" style=" display: flex; height: 120%;width:120%">
+            </div>
+            
+         </div></center>
+         <h1 style="padding:20px;font-size: 3rem;font-weight:bold;font-style:normal ; background: linear-gradient(maroon,rgb(208, 255, 0));
+    background-clip: text;
+    color:transparent;">LUNAR ECLIPSE: </h1>
+          <h6 style="font-size: 1.3rem; color: white;">A lunar eclipse happens when the Earth passes directly between the Sun and the Moon, casting its shadow onto the Moon and causing it to darken, often taking on a reddish hue known as a "blood moon" during totality.A lunar eclipse can only occur during a full moon, when the Sun, Earth, and Moon are aligned.
+
+About 29% of all lunar eclipses are total lunar eclipses; on average, any given location will see a total lunar eclipse every 2.3–2.5 years.
+
+The region of visibility for a lunar eclipse is usually more than half of Earth, allowing billions worldwide to witness the event.Earth's shadow has two parts: the umbra (dark central shadow causing total and partial eclipses) and the penumbra (outer shadow, producing subtle shading).
+
+A partial lunar eclipse occurs when part of the Moon enters the umbra, while a total lunar eclipse happens when the entire Moon is within the umbra.
+During totality, the Moon appears red or coppery because Earth's atmosphere refracts sunlight, scattering blue light and allowing red wavelengths to pass through and illuminate the Moon ("Rayleigh scattering").
+
+This effect is why lunar eclipses are safe to observe with the naked eye
+        </h6><br>
+
+        <ol style="font-size: 1.3rem; color: white;">
+            <li>There are different types of lunar eclipses:</li>
+            <li>Total lunar eclipse: The entire Moon passes through Earth's umbra (the dark, central shadow), turning red or copper due to Earth's atmosphere refracting sunlight.</li>
+            <li>Partial lunar eclipse: Only part of the Moon enters Earth's umbra, so only a section becomes dark.</li>
+            <li>Penumbral lunar eclipse: The Moon passes through Earth's penumbra (lighter outer shadow), causing a subtle dimming that is often hard to notice.</li>
+            
+        </ol><br>
+        <h6 style="font-size: 1.3rem; color: white;">During a total lunar eclipse, the Moon appears red because Earth's atmosphere scatters blue light, allowing red wavelengths to reach the Moon and reflect back ("blood moon" effect).
+
+Lunar eclipses are safe to observe with the naked eye and are visible from anywhere on the nighttime side of Earth. <br>
+Frequency and Duration: <br>
+Lunar eclipses occur about four to seven times a year, but total lunar eclipses at a particular location are less frequent—roughly every 2–3 years.
+
+The full event can last a few hours, with totality (the redness) lasting up to 107 minutes.
+            </h6>
+         </div><br>
+         <footer>
+                    <div id="footer"><br><br>
+                         <h1 id="h3" style="font-style: italic;">Be the Sun of your Solar System</h1><br><br>
+                        <div style="display: flex;">
+                             <p style="color :white;  font-size: 1.5rem;" >&copy; All rights reserved</p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                             <div style="display: flex;">
+                                    <a href="index.html"style="color :white">Home</a>
+                                    <a href="planets.html"style="color :white">Planets </a>
+                                    
+                                    <a href="eclipse.html"style="color :white">Eclipse </a>
+                                     <a href="about us.html"style="color :white ;">Orbit </a>
+                                </div>
+                                
+                                    <div style="display: flex;">
+                                        <a href="https://www.facebook.com/">
+                                    <img src="fb.png"style="width :30px"></a>
+                                    <a href="https://www.instagram.com/accounts/login/?hl=en">
+                                    <img src="ig.png"style="width :30px"></a>
+                                    <a href="https://x.com/">
+                                    <img src="tw.png"style="width :30px"></a>
+                                </div>
+                                
+                        </div>
+                    </div>
+                </footer>
+    </body>
+</html>
